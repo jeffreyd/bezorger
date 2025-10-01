@@ -10,7 +10,19 @@
 
 ## About (written by a human being)
 
+Do you want to track your box? ***Bezorger!*** Do you want to UPS? ***Bezorger!*** Another day,
+another AI-generated app from yours truly. This is package tracking. It doesn't directly track
+anything, I tried that in an earlier incarnation and it got way too complicated with API
+accounts and all that bullshit. I don't want complicated, so now you click on things and they
+open up the tracking URL.
 
+Things are color coded based on the shipper, and it supports UPS, FedEx, USPS, DHL, Amazon &
+OnTrac. There's a widget.
+
+I have a feeling this is full of bugs, Claude had real problems building the widget and getting
+it working specifically. I'm going to use it for a while and fix what I find, if anything,
+but it's, again, not likely to get new functionality. The point of these apps is to get what
+I'll be missing once I'm de-Googled, so they're going to reflect only what I need out of them.
 
 ## Key Features
 
